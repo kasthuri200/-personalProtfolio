@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kasthuri S - Software Developer | Open to Work</title>
+    <meta name="description" content="Software Developer specializing in Full Stack Development. Final year IT student seeking opportunities. View my projects and hire me.">
+    <meta name="keywords" content="Software Developer, Full Stack Developer, Web Developer, HTML, CSS, JavaScript, Java, Fresher, IT Graduate, Hire Developer">
+    <meta property="og:title" content="Kasthuri S - Software Developer Portfolio">
+    <meta property="og:description" content="Passionate Software Developer | Open to Work | Building modern web experiences">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="styles.css">
+    ...
+    
+  
+<!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<div id="progress-bar"></div>
+<!-- Safe DOM-ready scripts: theme toggle + rocket button listeners -->
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        // 1) Theme toggle — use the exact id used in your HTML.
+        // In your HTML you have: <button id="themeToggle" ...> so we use that id here.
+        const themeToggle = document.getElementById("themeToggle") || document.getElementById("theme-toggle");
+        if (themeToggle) {
+            themeToggle.addEventListener("click", () => {
+                document.body.classList.toggle("light-mode");
+            });
+        }
+
+        // 2) Rocket scroll-to-top button
+        const rocket = document.getElementById("rocket-btn");
+        if (rocket) {
+            rocket.addEventListener("click", () => {
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+        }
+
+        // 3) Any other elements you attach listeners to — safe guard example:
+        const resetBtn = document.getElementById("reset-btn");
+        if (resetBtn) {
+            resetBtn.addEventListener("click", () => {
+                const form = document.getElementById("contact-form");
+                if (form) form.reset();
+            });
+        }
+    });
+</script>
+
+
+
+
+<body>
+    <div class="container">
+
+        <!-- Navigation -->
+        <nav class="nav">
+            <button class="mobile-nav-btn" id="mobileNavBtn" aria-label="Menu">☰</button>
+
+        <div class="logo-square">S K</div>
+
+        
+
+
+
+            <div class="navlinks">
+                <a href="#about">About</a>
+                <a href="#experience">Education</a>
+                <a href="#projects">Projects</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact" class="cta contact-btn">Contact</a>
+            </div>
+            <button id="themeToggle" class="btn-outline">🌓</button>
+
+        </nav>
+
+        <!-- Hero Section -->
+        <header class="hero reveal-zoom">
+            <div class="hero-left">
+            <h1>Hi, I'm <span id="display-name" class="text-gradient">Kasthuri S</span>
+                <br><span id="typing-text" class="typing"></span>
+            </h1>
+
+                <p class="hero-subtitle">🎓 Final Year IT Student | 💼 Open to Work | 🚀 Building Modern Web Experiences</p>
+                <p>Passionate Frontend Developer specializing in creating responsive, user-friendly web applications. Ready to contribute to innovative projects and grow with a dynamic team.</p>
+
+                <div class="hero-cta">
+                <a class="btn btn-primary" href="#contact">💼 Hire Me</a>
+                <a class="btn btn-outline resume-btn" href="assets/updateOriginalresume.pdf" download="Kasthuri_S_Resume.pdf">📄 Download Resume</a>
+                <a class="btn btn-outline" href="https://www.linkedin.com/in/kasthuri5016" target="_blank">🔗 LinkedIn</a>
+                </div>
+            </div>
+
+            <div class="hero-right reveal-zoom">
+        <div class="profile-card-box">
+        
+            <img src="assets/profile.jpg" alt="Profile Photo" class="profile-photo">
+        
+            <h2 class="profile-name">Kasthuri S</h2>
+            <p class="profile-role">Software Developer</p>
+            <p class="profile-location">📍 Tiruvannamalai</p>
+        
+            <div class="profile-info">
+                <p>📞 <strong>Phone:</strong> 7603969037</p>
+                <p>✉️ <strong>Email:</strong> kasthuri6114@gmail.com</p>
+            <p>
+                🔗 <strong>LinkedIn:</strong>
+                <a href="https://www.linkedin.com/in/kasthuri5016" target="_blank" class="profile-link">
+                    linkedin.com/in/kasthuri5016
+                </a>
+            </p>
+
+            </div>
+        
+        </div>
+
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="section reveal-left">
+            <div class="card">
+                <h3>👨‍💻 About Me</h3>
+                <p><strong>Software Developer | B.Tech IT Student | Fresher</strong></p>
+                <p>Passionate B.Tech Information Technology student with hands-on experience in full-stack development and Java-based projects through online training and internships. I specialize in building modern, responsive web applications with strong problem-solving abilities and clean code practices.</p>
+                
+                <p>Completed Full Stack Web Development programs and workshops with practical exposure in building real-world applications. Quick learner eager to contribute to innovative projects and grow in a collaborative team environment.</p>
+
+                <p>📚 <strong>Training & Certifications:</strong></p>
+                <ul class="about-list">
+                    <li>🎓 Full Stack Web Development Online Internship (Remote)</li>
+                    <li>🎓 ECommerce App Development Workshop - Way2Me (1 Week)</li>
+                    <li>🎓 NPTEL Certification in Ethical Hacking (Score: 55%)</li>
+                </ul>
+
+                <p>💼 <strong>Currently seeking:</strong> Software Developer / Full Stack Developer / Junior Developer roles where I can apply my skills and continue learning.</p>
+            </div>
+        </section>
+
+        <!-- Experience/Education Section -->
+        <section id="experience" class="section reveal-right">
+            <h3>🎓 Education</h3>
+            <div class="card">
+                <div class="timeline-item">
+                    <h4>B.Tech in Information Technology</h4>
+                    <p class="timeline-meta">📍 Mahendra Engineering College For Women, Namakkal, Tamil Nadu</p>
+                    <p class="timeline-meta">🎯 CGPA: 7.8 | Expected Graduation: 2026</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>HSC - Mathematics and Biology</h4>
+                    <p class="timeline-meta">📍 Govt. Eklavya Model Res. HSS, Jawadhu Hills, Tamil Nadu</p>
+                    <p class="timeline-meta">🎯 Score: 70%</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>SSLC</h4>
+                    <p class="timeline-meta">📍 New Indian Matric Hi-tech Higher Secondary School, Tiruvannamalai, Tamil Nadu</p>
+                    <p class="timeline-meta">🎯 Score: 73%</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section reveal-left">
+            <h3>💼 Featured Projects</h3>
+
+            <div class="card-grid">
+
+                <!-- Project 1 -->
+                <div class="card reveal-zoom">
+                    <img src="assets/blockchain-screenshot.png" class="project-img" alt="Blockchain Simulator Project">
+
+                    <h4>🔗 Blockchain Simulator</h4>
+                    <p><strong>Tech Stack:</strong> Java, Cryptography, Data Structures</p>
+                    <p>Educational blockchain implementation demonstrating core concepts including block creation, SHA-256 hashing, chain validation, and proof-of-work mechanisms. Built to understand distributed ledger technology.</p>
+                    
+                    <p class="project-highlights">🎯 <strong>Key Features:</strong> Block mining, Hash validation, Chain integrity</p>
+
+                    <div class="project-links">
+                        <a class="btn btn-primary" href="https://github.com/kasthuri200/BlockchainSimulator.git" target="_blank">📂 View Code</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="card project-card reveal-zoom">
+                    <img src="assets/notes-app.png" alt="Notes App Project" class="project-img" />
+                
+                    <h4>📝 Notes App</h4>
+                    <p><strong>Tech Stack:</strong> HTML5, CSS3, JavaScript, LocalStorage API</p>
+                    <p>Feature-rich note-taking application with CRUD operations, local storage persistence, and responsive design. Users can create, edit, delete, and search notes with real-time updates.</p>
+                    
+                    <p class="project-highlights">🎯 <strong>Key Features:</strong> CRUD operations, Data persistence, Responsive UI</p>
+                
+                    <div class="project-links">
+                        <a href="https://github.com/kasthuri200/NotesApp" target="_blank" class="btn btn-primary">📂 View Code</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="section reveal-right">
+            <h3>📜 Certifications</h3>
+            <div class="card-grid">
+                
+                <!-- Certificate 1 -->
+                <div class="card reveal-zoom">
+                    <img src="assets/certificate.pdf/certificate1.jpeg" class="project-img" alt="NPTEL Ethical Hacking Certificate">
+                    <h4>Ethical Hacking</h4>
+                    <p>NPTEL Certification (Score: 55%)</p>
+                    <div class="project-links">
+                        <a class="btn btn-outline" href="assets/certificate.pdf/certificate1.jpeg" target="_blank">📄 View Certificate</a>
+                    </div>
+                </div>
+
+                <!-- Certificate 2 -->
+                <div class="card reveal-zoom">
+                    <img src="assets/certificate.pdf/certificate2.png" class="project-img" alt="Web Development Frontend Certificate">
+                    <h4>Web Development Using Frontend</h4>
+                    <p>Frontend Development Training</p>
+                    <div class="project-links">
+                        <a class="btn btn-outline" href="assets/certificate.pdf/certificate2.png" target="_blank">📄 View Certificate</a>
+                    </div>
+                </div>
+
+                <!-- Certificate 3 -->
+                <div class="card reveal-zoom">
+                    <img src="assets/certificate.pdf/certificate3.jpeg" class="project-img" alt="Conference Certificate">
+                    <h4>Conference Participation</h4>
+                    <p>Professional Development</p>
+                    <div class="project-links">
+                        <a class="btn btn-outline" href="assets/certificate.pdf/certificate3.jpeg" target="_blank">📄 View Certificate</a>
+                    </div>
+                </div>
+
+                <!-- Certificate 4 -->
+                <div class="card reveal-zoom">
+                    <img src="assets/certificate.pdf/certificate4.jpeg" class="project-img" alt="Java Full Stack Development Certificate">
+                    <h4>Java Full Stack Development</h4>
+                    <p>Complete Full Stack Training Program</p>
+                    <div class="project-links">
+                        <a class="btn btn-outline" href="assets/certificate.pdf/certificate4.jpeg" target="_blank">📄 View Certificate</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+       <!-- Skills Section -->
+        <section id="skills" class="section reveal-right">
+            <h3>🛠️ Technical Skills</h3>
+            <div class="card">
+                <div class="skills-category">
+                    <h4>Frontend Development</h4>
+                    <div class="chips">
+                        <span class="chip">HTML5</span>
+                        <span class="chip">CSS3</span>
+                        <span class="chip">JavaScript (Basic)</span>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h4>Programming Languages</h4>
+                    <div class="chips">
+                        <span class="chip">Java</span>
+                        <span class="chip">Python</span>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h4>Tools & Technologies</h4>
+                    <div class="chips">
+                        <span class="chip">Git & GitHub</span>
+                        <span class="chip">VS Code</span>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h4>Soft Skills</h4>
+                    <div class="chips">
+                        <span class="chip">Problem Solving</span>
+                        <span class="chip">Team Collaboration</span>
+                        <span class="chip">Quick Learner</span>
+                        <span class="chip">Communication</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section reveal-left">
+            <h3>📬 Let's Connect</h3>
+
+            <div class="card">
+                <p class="contact-intro">I'm actively seeking <strong>Software Developer</strong> opportunities. Whether you have a job opening, freelance project, or just want to connect, I'd love to hear from you!</p>
+                
+                <div class="contact-methods">
+                    <a href="mailto:kasthuri6114@gmail.com" class="contact-method">
+                        <span class="contact-icon">✉️</span>
+                        <span>kasthuri6114@gmail.com</span>
+                    </a>
+                    <a href="tel:+917603969037" class="contact-method">
+                        <span class="contact-icon">📞</span>
+                        <span>+91 7603969037</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/kasthuri5016" target="_blank" class="contact-method">
+                        <span class="contact-icon">🔗</span>
+                        <span>LinkedIn Profile</span>
+                    </a>
+                    <a href="https://github.com/kasthuri200" target="_blank" class="contact-method">
+                        <span class="contact-icon">💻</span>
+                        <span>GitHub Profile</span>
+                    </a>
+                </div>
+
+                <h4 style="margin-top: 32px;">📝 Send a Message</h4>
+                <form id="contact-form" action="https://formspree.io/f/xdkqyarl" method="POST">
+
+                    <div class="form-row">
+                        <input type="text" name="name" placeholder="Your name" required />
+                        <input type="email" name="_replyto" placeholder="Your email" required />
+                    </div>
+
+                    <input type="text" name="subject" placeholder="Subject" />
+
+                    <textarea name="message" placeholder="Your message" required></textarea>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Send</button>
+                        <button type="button" class="btn btn-outline" id="reset-btn">Reset</button>
+                    </div>
+
+                </form>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>© <span id="year"></span> Kasthuri S - Software Developer | Open to Work</p>
+            <div class="footer-social">
+                <a href="mailto:kasthuri6114@gmail.com" class="social-icon" aria-label="Email">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/kasthuri5016" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                    </svg>
+                </a>
+                <a href="https://github.com/kasthuri200" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                    </svg>
+                </a>
+            </div>
+        </footer>
+
+    </div>
+
+   <!- 🚀 Rocket Scroll-to-Top Button ->
+    <button id="rocket-btn">🚀</button>
+    
+    <script>
+        document.getElementById("rocket-btn").addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    </script>
+    
+    <script src="script.js"></script>
+
+</body>
+
+</html>
